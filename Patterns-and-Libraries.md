@@ -1,11 +1,14 @@
-This page contains useful resource mainly focused on .NET core 3.1
+This page contains useful resources mainly focused on .NET core 3.1
+---
+
+| Library                                        | Scope             |  Note |
+|------------------------------------------------|:------------------|------:|
+| [Scrutor](https://github.com/khellang/Scrutor) | IoC and DI        |       |
+| [MediatR](https://github.com/jbogard/MediatR)  | Mediator Pattern  |       |
 
 
-* [Scrutor](https://github.com/khellang/Scrutor) IoC and DI 
-* [MediatR](https://github.com/jbogard/MediatR) Mediator Pattern 
 
-
-Intersting resources
+Interesting resources
 ---
 are available at:
 https://codewithshadman.com/mediator-pattern-csharp/
