@@ -46,3 +46,22 @@ ng build --prod
 docker build -t genocs.democontainer .
 docker run -p 88:80 -d --name kp-container genocs.democontainer
 ```
+
+* Publish on DockerHub
+```
+docker tag genocs.democontainer genocs/democontainer:v1
+docker push genocs/democontainer:v1
+docker pull genocs/democontainer:latest
+```
+
+
+* Publish on Azure Container Registry without pipeline
+```
+az acr login --name genocsregistry
+docker tag genocs.democontainer genocs/democontainer:v1
+docker push genocs/democontainer:v1
+docker pull genocs/democontainer:latest
+```
+
+
+
