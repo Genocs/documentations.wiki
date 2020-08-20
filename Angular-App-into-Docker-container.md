@@ -34,6 +34,13 @@ LICENSE
 .vscode
 ```
 
+* Build the application
+```
+npm install
+ng build --prod
+```
+
+
 * Build image and run the container
 ```
 docker build -t genocs.democontainer .
