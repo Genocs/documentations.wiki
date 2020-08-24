@@ -49,8 +49,8 @@ docker run -p 88:80 -d --name kp-container genocs.democontainer
 
 * Publish on DockerHub
 ```
-docker tag genocs.democontainer genocs/democontainer:v1
-docker push genocs/democontainer:v1
+docker tag genocs.democontainer genocs/democontainer
+docker push genocs/democontainer
 docker pull genocs/democontainer:latest
 ```
 
@@ -58,8 +58,8 @@ docker pull genocs/democontainer:latest
 * Publish on Azure Container Registry without pipeline
 ```
 az acr login --name genocsregistry
-docker tag genocs.democontainer genocs/democontainer:v1
-docker push genocs/democontainer:v1
+docker tag genocs.democontainer genocsregistry/democontainer
+docker push genocs/democontainer
 docker pull genocs/democontainer:latest
 ```
 
