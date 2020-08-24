@@ -55,13 +55,4 @@ docker pull genocs/democontainer:latest
 ```
 
 
-* Publish on Azure Container Registry without pipeline
-```
-az acr login --name genocsregistry
-docker tag genocs.democontainer genocsregistry/democontainer
-docker push genocs/democontainer
-docker pull genocs/democontainer:latest
-```
-
-
 
