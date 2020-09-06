@@ -19,12 +19,13 @@ and remember:
 
 
 ## Setup the Idea
-**TBW**
+This stage shoud describe the idea behind the product. The market analysis, the MVP (Minimum Viable Product) definition and the identification of KPI. 
 
 ## Project management
+- [[Atlassian] Jira](https://www.atlassian.com/software/jira)
+- [[Atlassian] Trello](https://trello.com/)
 - [Figma](https://www.figma.com/)
-- [Trello](https://trello.com/)
-- [Microsoft VSTS](https://dev.azure.com/)
+- [[Microsoft] VSTS](https://dev.azure.com/)
 - Microsoft Project
 
 
@@ -38,15 +39,15 @@ and remember:
 ### Source code Versioning
 The source code versioning is the repository where different developers stores the result of their work. This tool could and should be used even when the development team is composed by few members even only one.
 
-These repositories allows to store projects both in a public and private fashion. The most importan one are: 
-- [Bitbutchet](https://bitbucket.org/)
+These repositories allows to store projects both in a public and private fashion. The most importants one are: 
+- [[Atlassian] Bitbutchet](https://bitbucket.org/)
 - [GitHub](https://github.com/)
-- [VSTS](https://azure.microsoft.com/en-us/services/devops/)
+- [[Microsoft] VSTS](https://azure.microsoft.com/en-us/services/devops/)
 
 ### CI/CD (Continuous Integration / Continuous Deploy) (How to build tests and run)
 - [Circle CI](https://circleci.com/)
 - [Travis CI](https://travis-ci.com/)
-- [Azure Devops](https://dev.azure.com/)
+- [[Microsoft] Azure Devops](https://dev.azure.com/)
 
 ### Package manager (How store the artifacts)
 - [NuGet](https://www.nuget.org/) [.NET]
