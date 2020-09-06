@@ -1,7 +1,7 @@
 Welcome to Genocs documentations wiki!
 ===================
 
-This wiki is intended to recap the main steps required to convert an idea into a software product. The process it is not straightforward ever. There are a lot of variables and these variables are not clear at the beginning, often. Besides that, the rules and the targets change very often without evaluating the impact of the changes.
+This wiki is intended to recap the main steps required to convert an idea into a software product. The process it is not straightforward ever. There are a lot of variables and these variables, often, are not clear at the beginning. Besides that, the rules and the targets change very often without evaluating the impact of the changes.
 
 To design and correctly implement a project it is necessary to have a clear and deeply knowledge of different areas, technologies, tools, and above all, the right mindset.
 
@@ -15,17 +15,17 @@ Before starting to do anything, do not forget to apply these general golden rule
 and remember:
 
 > - The best and fastest way to do something is do not.
-> - So before start, ask to yourself: **it is needed**?
+> - So before start, ask to yourself: **it is really needed**?
 
 
 ## Setup the Idea
 **TBW**
 
 ## Project management
-- Figma
-- Trello
-- VSTS
-- Project
+- [Figma](https://www.figma.com/)
+- [Trello](https://trello.com/)
+- [Microsoft VSTS](https://dev.azure.com/)
+- Microsoft Project
 
 
 ## Architecture
@@ -49,24 +49,24 @@ These repositories allows to store projects both in a public and private fashion
 - [Azure Devops](https://dev.azure.com/)
 
 ### Package manager (How store the artifacts)
-- Nuget
-- MyGet
-- DockerHub
+- [NuGet](https://www.nuget.org/) [.NET]
+- [MyGet](https://www.myget.org/) [.NET]
+- [DockerHub](https://hub.docker.com/) [Container registry]
 - Private Repository
 
 
 ## The platforms (Where the solution is executed)
 
-- Local
-- Device
-- Private cloud
+- Local [StandAlone local Application]
+- Device [Mobile and/or Embedded Application]
+- On-Prem
 - Public Cloud
-	- Azure		
-	- AWS
-	- Google Cloud
-	- Digital Ocean
+	- [Azure](https://portal.azure.com/)
+	- [AWS](https://aws.amazon.com/)
+	- [Google Cloud](https://cloud.google.com/)
+	- [Digital Ocean](https://cloud.digitalocean.com/)
 
-### The extenal service (What kind of infrustructure the services are needs)
+### The external services (What kind of infrustructure the services are needs)
 
 - Database
 	- MongoDB
@@ -74,6 +74,7 @@ These repositories allows to store projects both in a public and private fashion
 	- Oracle database
 	
 - Enterprice message broker
+	- RabbitMQ
 
 - Mail sender
 - SMS sender
@@ -83,6 +84,8 @@ These repositories allows to store projects both in a public and private fashion
 
 - Backend services
 - Frontend Services
+- Mobile and Embedded
+- Machine learning 
 - Data analysis and processing
 
 ### Backend services
