@@ -8,17 +8,29 @@ npm install
 ng serve
 ng build --prod
 ```
-* Copy Docker file
+
+* Create the file ***Dockerfile*** and add the following lines 
 ```
+### STAGE 1: Build ###
+FROM node:12.7-alpine AS build
+#FROM node:14.9.0-alpine3.10 AS build
+
+WORKDIR /usr/src/app
+COPY package.json package-lock.json ./
+RUN npm install
+COPY . .
+RUN npm run build --prod
+
+### STAGE 2: Run ###
 FROM nginx:alpine
-
+COPY nginx.conf /etc/nginx/nginx.conf
 WORKDIR /usr/share/nginx/html
-COPY ./dist/democontainer/. .
+COPY --from=build /usr/src/app/dist/democontainer .
 ```
 
-* Copy .dockerignore file
-
+* Create the file ***.dockerignore*** and add the following lines
 ```
+dist
 node_modules
 npm-debug.log
 Dockerfile*
@@ -34,12 +46,24 @@ LICENSE
 .vscode
 ```
 
-* Build the application
+* Create the file ***nginx.conf*** and add the following lines
 ```
-npm install
-ng build --prod
-```
+http {
 
+    include /etc/nginx/mime.types;
+
+    server {
+        listen 80;
+        server_name localhost;
+        root /usr/share/nginx/html;
+        index index.html;
+
+        location / {
+            try_files $uri $uri/ /index.html;
+        }
+    }
+}
+```
 
 * Build image and run the container
 ```
