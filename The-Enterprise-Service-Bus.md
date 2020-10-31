@@ -2,7 +2,7 @@ The Service bus is a key concept for every project with activities that needs to
 
 Long running task and third party integration task are activities that required to be managed by Enterprise service bus.
 
-## Available library
+## Available libraries
 The following section list some libraries that can be used in .NET application
 
 1) Commercial full fledged libraries
