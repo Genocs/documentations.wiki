@@ -5,7 +5,7 @@ Long running task and third party integration task are activities that required 
 ## Available library
 The following section list some libraries that can be used in .NET application
 
-1) Commercial Full flagged libraries
+1) Commercial full fledged libraries
     - [Particular - Nservice Bus](https://particular.net/nservicebus)
 
 2) Open source libraries
