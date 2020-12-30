@@ -69,13 +69,23 @@ These repositories allows to store projects both in a public and private fashion
 
 ### The external services (What kind of infrustructure the services are needs)
 
-- Database
-	- MongoDB
-	- Microsoft SQL Server
-	- Oracle database
+- Datastore
+    - [MongoDB](https://www.mongodb.com/)
+    - [Elastic Search](https://www.elastic.co/)
+    - [Google Firebase Database](https://firebase.google.com/products/realtime-database)
+    - [Neo4j](https://neo4j.com/)
+    - [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server)
+    - [Oracle database](https://www.oracle.com/database/) 
 	
 - Enterprice message broker
-	- RabbitMQ
+    - [RabbitMQ](https://www.rabbitmq.com/)
+
+- Enterprice Service Bus
+	- [Particular-NServicebus](https://particular.net/)
+	- [MassTransit](https://masstransit-project.com/)
+	- [Rebus](https://github.com/rebus-org/Rebus/)
+	- [RawRabbit](https://github.com/pardahlman/RawRabbit/)
+
 
 - Mail sender
 - SMS sender
@@ -95,10 +105,8 @@ These repositories allows to store projects both in a public and private fashion
 - C/C++
 - .NET C#
 - html/css
-- nodejs
-- Java 
 - kotlin
 - GO
 - Python
-
-
+- nodejs
+- Java
