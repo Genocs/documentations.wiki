@@ -118,8 +118,12 @@ http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 wsl hostname -I
 
 # microk8s 
-microk8s kubectl apply -f qrcode.yaml
 
+``` bash
+microk8s status
+microk8s kubectl get all --all-namespaces
+microk8s kubectl apply -f qrcode.yaml
+```
 ## Check the list of services and forward the post to allow access to the dashboard from windows host
 
 ``` bash
