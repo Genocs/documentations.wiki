@@ -113,7 +113,7 @@ minikube dashboard (--url)
 
 http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/(. | #/login)
 
-## How to get the wsl2 ip address from the windows host
+## Wsl2 ip address from the windows host
 
 wsl hostname -I
 
