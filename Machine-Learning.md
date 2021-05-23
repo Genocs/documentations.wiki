@@ -5,6 +5,7 @@ This document contains a list of useful Machine Learning resources.
 
 
 
+
 ## Theory: The Math
 
 [Deep Learning Book](http://www.deeplearningbook.org/) - The Ian Goodfellow and Yoshua Bengio and Aaron Courville book.
@@ -21,6 +22,13 @@ This document contains a list of useful Machine Learning resources.
 [Standford Convolutional Network](https://cs231n.github.io/convolutional-networks/)
 
 [Aymeric Damien Github](https://github.com/aymericdamien) - The Aymeric Damien github link. He teach me to understand how to use Tensorflow
+
+
+
+## Books
+
+[Hands-On Machine Learning with Scikit-Learn and TensorFlow](https://www.oreilly.com/library/view/hands-on-machine-learning/9781491962282/) - Aurélien Géron
+
 
 ----
 
